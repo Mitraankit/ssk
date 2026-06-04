@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SSK Public School - Excellence in Education">
+    <meta name="keywords" content="school, education, academics, admissions">
+    <title>SSK Public School - Excellence in Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header with Contact Info -->
+    <div class="top-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i>
+                        <p><strong><a href="tel:+917563031324">+91 7563031324</a> | <a href="tel:+919835043845">+91
+                                    9631121543</a> | <a href="tel:+918210911467">+91 8210911467</a></strong></p>
+                    </span>
+                    <span><i class="fas fa-envelope"></i> <a
+                            href="mailto:sskpublicschool21@gmail.com"><strong>sskpublicschool21@gmail.com</strong></a></span>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1CTYKf26c3/" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/s.s.k._public_school/" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918210911467" target="_blank" aria-label="WhatsApp" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo-section">
+                    <div class="logo">
+                        <img src="asset/school_logo.png" alt="SSK Public School Logo">
+                    </div>
+                    <div class="school-name">
+                        <!-- <h1>SSK Public School</h1> -->
+                        <h1><strong>SSK Public School</strong></h1>
+                        <h5>Under the aegis of Sarugiya Kuwar Foundation Educational and Welfare Charitable Trust</h5>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#about" class="nav-link">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#vision">Vision & Mission</a></li>
+                            <li><a href="#director">Director's Message</a></li>
+                            <li><a href="#manager">Manager's Message</a></li>
+                            <li><a href="#faculty">Faculty</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-dropdown">
+                        <a href="#academics" class="nav-link">Academics</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#curriculum">Curriculum</a></li>
+                            <li><a href="#academic-calendar">Academic Calendar</a></li>
+                            <li><a href="#fee-structure">Fee Structure</a></li>
+                            <li><a href="#rules">Rules & Regulations</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#admissions" class="nav-link">Admissions</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="public-disclosure.html" class="nav-link">Mandatory Public Disclosure</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide" style="background-image: url('asset/inugration.JPG');"></div>
+            <div class="slide" style="background-image: url('asset/educational tour.jpg');"></div>
+            <div class="slide" style="background-image: url('asset/sports.jpg');"></div>
+            <div class="slide" style="background-image: url('asset/sci exhi.JPG');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">Nurturing Minds, Building Futures</h2>
+                <p class="hero-subtitle">Where Academic Excellence Meets Character Development</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="scrollToSection('admissions')">Apply Now</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">1500+</div>
+                    <div class="stat-label">Students Enrolled</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Faculty Members</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">05+</div>
+                    <div class="stat-label">Years of Trust</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Focus on Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <h2 class="section-title">Who We Are?</h2>
+                    <h3>SSK Public School</h3>
+                    <p>SSK Public School is a renowned educational institution dedicated to providing quality education
+                        in a nurturing and
+                        disciplined environment. We focus on the overall development of students by fostering academic
+                        excellence, strong
+                        values, creativity, and confidence.
+                    </p>
+                    <p>Following the CBSE curriculum, the school blends modern learning with Indian culture and
+                        traditions. Our mission is to
+                        develop responsible, knowledgeable, and compassionate individuals who are prepared to succeed in
+                        life and contribute
+                        positively to society.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-book"></i>
+                            <span>Comprehensive Curriculum</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <span>Expert Faculty</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-flask"></i>
+                            <span>Modern Facilities</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-medal"></i>
+                            <span>Excellence Focused</span>
+                        </div>
+                    </div>
+                    <a href="#vision" class="learn-more-link">Learn More →</a>
+                </div>
+                <div class="about-image">
+                    <img src="asset/inugration.JPG" alt="SSK Public School Inauguration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vision-mission" id="vision">
+        <div class="container">
+            <h2 class="section-title">Vision & Mission</h2>
+            <div class="vm-grid">
+                <div class="vm-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>At SSK Public School, our vision is to foster a dynamic learning environment that nurtures
+                        excellence, integrity,
+                        creativity, and lifelong learning. We are committed to shaping confident, responsible, and
+                        compassionate individuals who
+                        uphold strong moral values and contribute positively to society. We envision our students
+                        emerging as future leaders,
+                        innovators, and global citizens who embrace challenges with determination, think critically, act
+                        ethically, and make
+                        meaningful contributions toward building a better nation and a more progressive world.
+                    </p>
+                </div>
+                <div class="vm-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>Our mission is to provide high-quality, value-based education in a safe, supportive, and
+                        disciplined environment. We
+                        strive to promote academic excellence, character development, and essential life skills through
+                        innovative teaching and
+                        holistic learning experiences. By encouraging curiosity, confidence, leadership, and social
+                        responsibility, we empower
+                        students to realize their full potential and become responsible, compassionate, and successful
+                        citizens capable of
+                        making a positive impact on society..</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director's Message -->
+    <section class="director-message" id="director">
+        <div class="container">
+            <div class="director-wrapper">
+                <div class="director-image">
+                    <img src="asset/Director.jpeg" alt="Dr. Ganour Ray - Director of SSK Public School">
+                </div>
+                <div class="director-text">
+                    <h2 class="section-title">Director's Message</h2>
+                    <p class="director-quote">"Education is not merely about acquiring knowledge; it's about developing
+                        the wisdom to use it responsibly."</p>
+                    <p>Dear Parents and Students,</p>
+                    <p>At SSK Public School, we believe that education is a transformative journey. Our institution
+                        stands as a testament to excellence, where each student is nurtured to discover their unique
+                        potential. We focus on creating an environment that encourages curiosity, fosters innovation,
+                        and builds character.</p>
+                    <p>Our dedicated faculty works tirelessly to ensure that every child receives not just academic
+                        instruction, but also guidance in becoming a responsible global citizen. We invite you to be
+                        part of this remarkable journey of growth and achievement.</p>
+                    <p class="director-signature">
+                        <strong>Dr. Ganour Ray</strong><br>
+                        <span>Director, SSK Public School</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manager's Message -->
+    <section class="director-message manager-message" id="manager">
+        <div class="container">
+            <div class="director-wrapper">
+                <div class="director-text">
+                    <h2 class="section-title">Manager's Message</h2>
+                    <p class="director-quote">"The best way to predict the future is to create it." – Abraham Lincoln
+                    </p>
+                    <p>Dear Parents, Students, and Well-wishers,</p>
+                    <p>At SSK Public School, we believe that education is the key to unlocking every child's potential
+                        and shaping a successful
+                        future. Our goal is to provide a nurturing environment where students develop not only academic
+                        excellence but also
+                        strong values, discipline, confidence, and a sense of responsibility. We strive to inspire
+                        curiosity, creativity, and a
+                        lifelong love for learning, enabling our students to become capable and compassionate
+                        individuals.</p>
+                    <p>The success of our students is built on the combined efforts of teachers, parents, and the school
+                        community. Together,
+                        we create opportunities that encourage growth, innovation, and character development. As we
+                        continue our journey toward
+                        excellence, I extend my heartfelt wishes to all our students and encourage them to dream big,
+                        work hard, and uphold the
+                        values that will guide them toward a bright and successful future.
+                    </p>
+                    <p class="director-signature">
+                        <strong>Vikash Kumar</strong><br>
+                        <span>Manager, SSK Public School</span>
+                    </p>
+                </div>
+                <div class="director-image">
+                    <img src="asset/Manager.jpeg" alt="Manager of SSK Public School">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Faculty Section -->
+    <section class="faculty" id="faculty">
+        <div class="container">
+            <h2 class="section-title">Our Faculty</h2>
+            <p class="section-subtitle">Experienced Educators Dedicated to Excellence</p>
+
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Mr. Sunny Kumar</h3>
+                    <p class="faculty-role">English Educator</p>
+                    <p class="faculty-bio">English educator with 12 years of experience, dedicated to improving
+                        students' language skills and confidence.</p>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Mr. Umesh Kumar</h3>
+                    <p class="faculty-role">Science Educator</p>
+                    <p class="faculty-bio">Passionate Science educator with 13 years of experience, promoting inquiry,
+                        innovation, and scientific understanding.</p>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Mr. Ram Janam</h3>
+                    <p class="faculty-role">Social Science Educator</p>
+                    <p class="faculty-bio">SST educator with 12 years of experience, inspiring curiosity about society
+                        and history.</p>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Mr. Uday Kumar</h3>
+                    <p class="faculty-role">Mathematics Educator</p>
+                    <p class="faculty-bio">Mathematics educator with 10 years of experience, inspiring confidence,
+                        accuracy, and critical thinking in students.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section class="academics" id="academics">
+        <div class="container">
+            <h2 class="section-title">Our Academic Programs</h2>
+            <div class="academics-grid">
+                <div class="academic-card">
+                    <div class="academic-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Primary Section</h3>
+                    <p>Classes I-V</p>
+                    <ul class="program-features">
+                        <li>Play-based learning</li>
+                        <li>STEM integration</li>
+                        <li>Language development</li>
+                        <li>Creative expression</li>
+                    </ul>
+                </div>
+                <div class="academic-card">
+                    <div class="academic-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Middle School</h3>
+                    <p>Classes VI-VIII</p>
+                    <ul class="program-features">
+                        <li>Subject specialization</li>
+                        <li>Scientific thinking</li>
+                        <li>Life skills</li>
+                        <li>Project-based learning</li>
+                    </ul>
+                </div>
+                <div class="academic-card">
+                    <div class="academic-icon">
+                        <i class="fas fa-flask-vial"></i>
+                    </div>
+                    <h3>Senior School</h3>
+                    <p>Classes IX-X</p>
+                    <ul class="program-features">
+                        <li>Advanced learning</li>
+                        <li>Science & Mathematics focus</li>
+                        <li>Career Guidance</li>
+                        <li>Competitive Exam Preparation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="admissions" id="admissions">
+        <div class="container">
+            <h2 class="section-title">Admissions</h2>
+            <p class="section-subtitle">Join SSK Public School - Where Excellence Begins</p>
+
+            <div class="admissions-content">
+                <div class="admissions-info">
+                    <h3>Admission Process</h3>
+                    <ol class="process-list">
+                        <li>
+                            <strong>Application Submission</strong>
+                            <p>Fill out the online application form with required documents</p>
+                        </li>
+                        <li>
+                            <strong>Entrance Test/Interview</strong>
+                            <p>Attend the entrance examination or interview as per class level</p>
+                        </li>
+                        <li>
+                            <strong>Merit List</strong>
+                            <p>Selected candidates are announced based on performance</p>
+                        </li>
+                        <li>
+                            <strong>Confirmation & Registration</strong>
+                            <p>Complete enrollment with fees payment and documentation</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="admissions-sidebar">
+                    <div class="admission-box">
+                        <h3>Required Documents</h3>
+                        <ul class="documents-list">
+                            <li>Photocopy of the Student's Birth Certificate.</li>
+                            <li>Photocopy of the Student's Aadhaar Card.
+                            </li>
+                            <li>Photocopies of Father's and Mother's Aadhaar Cards.</li>
+                            <li>Recent Passport Size Photographs:
+                                <ul>
+                                    <ul>Student - 4 Copies</ul>
+                                    <ul>Father - 2 Copies</ul>
+                                    <ul>Mother - 2 Copies</ul>
+                                </ul>
+                            </li>
+                            <li>One Family Photograph (including the student and parents).</li>
+                            <li>Original Transfer Certificate (TC) from the previous school (if applicable).
+                            </li>
+                            <li>Previous Class Mark Sheet/Report Card.
+                            </li>
+                            <li>Proof of Residential Address.
+                            </li>
+                            <li>Caste Certificate (if applicable).
+                            </li>
+                            <li>Medical Certificate (if required).
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdK1Eb1zFo0DqT-PTluw9EGFMrwTYXzW_tBaNdYjiVX2WMLEg/viewform"
+                        class="btn btn-primary" style="width: 100%;">Apply Online</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities" id="facilities">
+        <div class="container">
+            <h2 class="section-title">Our Facilities</h2>
+
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Science Laboratories</h3>
+                    <!-- <p>State-of-the-art laboratories for Physics, Chemistry, and Biology with modern equipment and
+                        safety standards.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-computer"></i>
+                    </div>
+                    <h3>Computer Labs</h3>
+                    <!-- <p>Modern computer facilities with latest technology for coding, programming, and digital literacy
+                        education.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Library</h3>
+                    <!-- <p>Comprehensive library with 10,000+ books, digital resources, and reading spaces for student
+                        research.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-volleyball-ball"></i>
+                    </div>
+                    <h3>Sports Complex</h3>
+                    <!-- <p>Complete sports facilities including cricket field, basketball court, badminton court, and
+                        athletic track.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Arts & Music Studio</h3>
+                    <!-- <p>Well-equipped studio for music, art, and cultural activities with specialized instructors.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Transport Facility</h3>
+                    <!-- <p>Safe and comfortable transportation with GPS-enabled buses covering all major areas.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Cafeteria</h3>
+                    <!-- <p>Hygienic food facility serving nutritious meals prepared by trained chefs under strict
+                        guidelines.</p> -->
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CCTV Surveillance</h3>
+                    <!-- <p>Complete campus coverage with high-definition CCTV cameras for student safety and security.</p> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">Moments of Excellence</p>
+
+            <div class="gallery-grid">
+                <a href="gallery-sports.html" class="gallery-item">
+                    <img src="asset/sports_event/1.jpg" alt="Sports Event Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Sports Event</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+                <a href="gallery-academics.html" class="gallery-item">
+                    <img src="asset/educational tour.jpg" alt="Academic Program Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Academic Program</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+                <a href="gallery-cultural.html" class="gallery-item">
+                    <img src="asset/cultural_event/1.png" alt="Cultural Event Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Cultural Event</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+                <a href="gallery-campus.html" class="gallery-item">
+                    <img src="asset/tour.jpg" alt="Campus Life Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Campus Life</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+                <a href="gallery-science.html" class="gallery-item">
+                    <img src="asset/science_fair/1.jpg" alt="Science Fair Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Science Fair</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+                <a href="gallery-graduation.html" class="gallery-item">
+                    <img src="asset/inugration.JPG" alt="Graduation Gallery Thumbnail">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Graduation</h3>
+                            <span class="view-album-btn">View Album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+
+            <div class="contact-info-box">
+                <h3>Contact Information</h3>
+
+                <div class="contact-items-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>SSK Public School<br>Jahangirpur Sham Hatt,<br>Mahnar Road, Desari,<br>Vaishali - 844504<br>Bihar, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>
+                                <a href="tel:+917563031324">+91&nbsp;7563031324</a><br>
+                                <a href="tel:+919631121543">+91&nbsp;9631121543</a><br>
+                                <a href="tel:+918210911467">+91&nbsp;8210911467</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:sskpublicschool21@gmail.com">sskpublicschool21@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p><span class="nowrap">Monday - Friday:</span> <span class="nowrap">8:00 AM - 3:00 PM</span><br><span class="nowrap">Saturday:</span> <span class="nowrap">9:00 AM - 1:00 PM</span><br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-wrapper">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CTYKf26c3/" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/s.s.k._public_school/" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://api.whatsapp.com/send/?phone=918210911467&text&type=phone_number&app_absent=0"
+                            aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section-wrapper" id="map">
+        <div class="container">
+            <div class="map-card">
+                <h3>Find Us on Map</h3>
+                <iframe
+                    src="https://maps.google.com/maps?q=S.S.K%20Public%20school,%20Jahangirpur%20Sham%20Hatt,%20Desari,%20Bihar%20844504&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About School</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#vision">Vision & Mission</a></li>
+                        <li><a href="#director">Director's Message</a></li>
+                        <li><a href="#manager">Manager's Message</a></li>
+                        <li><a href="#faculty">Faculty</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Academics</h4>
+                    <ul>
+                        <li><a href="#academics">Our Programs</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#curriculum">Curriculum</a></li>
+                        <li><a href="#academic-calendar">Academic Calendar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Facilities</h4>
+                    <ul>
+                        <li><a href="#infrastructure">Infrastructure</a></li>
+                        <li><a href="#sports">Sports</a></li>
+                        <li><a href="#transport">Transport</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">Fee Payment</a></li>
+                        <li><a href="#">Downloads</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SSK Public School. All rights reserved. | Designed and Developed by Manish Kumar and
+                    Kriti Raj</p>
+                <!-- <div class="footer-links">
+                    <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Sitemap</a>
+                </div> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
